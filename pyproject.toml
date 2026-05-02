@@ -1,0 +1,17 @@
+[project]
+name = "modal-vllm-inference"
+version = "0.1.0"
+description = "Modal vLLM deployment based on the live vllm_inference example"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.12,<4",
+    "modal>=1.1,<2",
+    "openai>=1.76,<2",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["client", "vllm_inference"]

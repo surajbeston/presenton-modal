@@ -1,0 +1,9 @@
+README.md
+client.py
+pyproject.toml
+vllm_inference.py
+modal_vllm_inference.egg-info/PKG-INFO
+modal_vllm_inference.egg-info/SOURCES.txt
+modal_vllm_inference.egg-info/dependency_links.txt
+modal_vllm_inference.egg-info/requires.txt
+modal_vllm_inference.egg-info/top_level.txt

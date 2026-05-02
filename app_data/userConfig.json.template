@@ -1,0 +1,22 @@
+{
+    "AUTH_USERNAME": "",
+    "AUTH_PASSWORD_HASH": "",
+    "AUTH_SECRET_KEY": "",
+    "CODEX_ACCESS_TOKEN": "",
+    "CODEX_REFRESH_TOKEN": "",
+    "CODEX_TOKEN_EXPIRES": "",
+    "CODEX_ACCOUNT_ID": "",
+    "CODEX_USERNAME": "Suraj Jha",
+    "CODEX_EMAIL": "",
+    "CODEX_IS_PRO": true,
+    "LLM": "codex",
+    "CODEX_MODEL": "gpt-5.4",
+    "IMAGE_PROVIDER": "gemini_flash",
+    "OPENAI_MODEL": "",
+    "PEXELS_API_KEY": "",
+    "CUSTOM_MODEL": "qwen/qwen3.6-flash",
+    "CUSTOM_LLM_API_KEY": "",
+    "CUSTOM_LLM_URL": "https://openrouter.ai/api/v1",
+    "GOOGLE_API_KEY": "",
+    "DISABLE_IMAGE_GENERATION": true
+}
